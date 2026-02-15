@@ -4,5 +4,5 @@ export default defineConfig({
   root: '.',
   publicDir: 'public',
   build: { outDir: 'dist' },
-  test: { environment: 'jsdom' },
+  test: { environment: 'node' },
 });
