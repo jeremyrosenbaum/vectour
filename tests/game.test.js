@@ -144,8 +144,8 @@ describe('GameEngine', () => {
   it('reveal radius is clamped at extremes', () => {
     const veryLow = engine.getRevealRadius(-0.5);
     const veryHigh = engine.getRevealRadius(1.0);
-    expect(veryLow).toBeCloseTo(0.03);
-    expect(veryHigh).toBeCloseTo(0.15);
+    expect(veryLow).toBeCloseTo(0.08);
+    expect(veryHigh).toBeCloseTo(0.25);
   });
 
   it('resets state on new game', () => {

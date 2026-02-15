@@ -98,7 +98,6 @@ export class App {
 
     // Clear history
     this.ui.updateHistory([]);
-    this.ui.historyEl = document.getElementById('guess-history');
     document.getElementById('guess-history').classList.remove('open');
 
     this.requestRender();

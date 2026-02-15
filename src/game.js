@@ -5,10 +5,10 @@
 
 import { getEmbedding, getCoords, dotProduct, computeAllSimilarities } from './data.js';
 
-const MIN_REVEAL_RADIUS = 0.03;  // fraction of map extent
-const MAX_REVEAL_RADIUS = 0.15;
-const SIM_LOW = 0.1;   // similarity at which reveal radius starts growing
-const SIM_HIGH = 0.7;  // similarity at which reveal radius is maxed
+const MIN_REVEAL_RADIUS = 0.08;  // fraction of map extent
+const MAX_REVEAL_RADIUS = 0.25;
+const SIM_LOW = 0.0;   // similarity at which reveal radius starts growing
+const SIM_HIGH = 0.6;  // similarity at which reveal radius is maxed
 
 export class GameEngine {
   constructor(data) {
