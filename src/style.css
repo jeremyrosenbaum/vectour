@@ -1,0 +1,84 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0a0e17;
+  --surface: #131a2b;
+  --text: #c8d6e5;
+  --text-dim: #5a6a7a;
+  --accent: #3b82f6;
+  --hot: #c41e3a;
+  --warm: #e8721c;
+  --cold: #1a3a5c;
+  --input-height: 56px;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'SF Mono', 'Cascadia Code', 'Fira Code', monospace;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#map {
+  flex: 1;
+  width: 100%;
+  display: block;
+  touch-action: none;
+}
+
+#ui {
+  position: relative;
+}
+
+#guess-history {
+  max-height: 40vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  display: none;
+}
+
+#guess-history.open {
+  display: block;
+}
+
+#input-bar {
+  display: flex;
+  padding: 8px;
+  background: var(--surface);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  gap: 8px;
+}
+
+#guess-input {
+  flex: 1;
+  height: var(--input-height);
+  padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px; /* prevents iOS zoom on focus */
+  outline: none;
+}
+
+#guess-input:focus {
+  border-color: var(--accent);
+}
+
+#guess-input::placeholder {
+  color: var(--text-dim);
+}
