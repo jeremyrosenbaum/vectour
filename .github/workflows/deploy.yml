@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
 
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   deploy-site:
     uses: jeremyrosenbaum/jayro-infra/.github/workflows/deploy-amplify.yml@main
