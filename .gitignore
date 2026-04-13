@@ -1,5 +1,6 @@
 node_modules/
 dist/
+deploy.zip
 public/data/*.bin
 public/data/meta.json
 data-pipeline/__pycache__/

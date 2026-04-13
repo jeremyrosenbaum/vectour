@@ -1,0 +1,15 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy-site:
+    uses: jeremyrosenbaum/jayro-infra/.github/workflows/deploy-amplify.yml@main
+    with:
+      app-id: d442n7slrn2xz
+      region: us-east-1
+      build-command: npm run build
+      build-output: dist
+      node-version: "20"
+    secrets: inherit

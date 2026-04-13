@@ -96,3 +96,17 @@ The design doc mentions that reveal radius scales with similarity — good guess
 - **Tuning matters:** The min/max reveal radius and the similarity-to-radius curve will significantly affect how the game feels. Too generous = no fog of war challenge. Too stingy = tedious early game.
 
 This needs playtesting to get right. Start with something reasonable and iterate.
+
+## Deployment
+
+This project deploys automatically via GitHub Actions when changes are pushed to `main`.
+
+- **Type:** Amplify static site
+- **Subdomain:** vectour.jayro.ai
+- **Amplify App ID:** d442n7slrn2xz
+- **Region:** us-east-1
+- **CI/CD:** Push to `main` triggers `.github/workflows/deploy.yml`, which calls a reusable workflow from `jayro-infra`
+- **Branch workflow:** Use feature branches for development. Merge to `main` to deploy.
+- **Infra changes:** Managed in [jayro-infra](https://github.com/jeremyrosenbaum/jayro-infra)
+
+Deployment is handled by CI/CD — there is no manual deploy script.
